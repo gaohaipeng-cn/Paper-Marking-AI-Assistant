@@ -1,0 +1,33 @@
+# 本地配置与密钥
+config.ini
+
+# 运行数据：数据库、答卷图片、模板、导出文件等
+data/
+
+# 打包产物与 PyInstaller 临时目录
+dist/
+build/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+.venv/
+venv/
+env/
+.env
+
+# 日志
+*.log
+
+# 系统与编辑器杂项
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# 公众号宣传草稿，不随源码仓库提交
+公众号文章_纸笔阅卷AI分析助手.txt
